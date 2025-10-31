@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inspiration&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Just+Another+Hand&family=Knewave&display=swap');
+@import "tailwindcss";
+.another{
+    
+    font-family: "Just Another Hand", cursive;
+ 
+  font-style: normal;
+}
+*{
+    font-family: "Inter", sans-serif;
+}
+.knewave {
+  font-family: "Knewave", system-ui;
+
+  font-style: normal;
+}
+.inspiration {
+  font-family: "Inspiration", cursive;
+  
+  
+}
